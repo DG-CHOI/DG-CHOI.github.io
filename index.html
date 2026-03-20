@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Apple Game</title>
+  <style>
+    body { margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); font-family: Arial, sans-serif; }
+    canvas { border: 2px solid white; background-color: #222; }
+    #startButton { margin-bottom: 20px; padding: 10px 20px; font-size: 18px; background-color: #ff6b6b; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    #startButton:hover { background-color: #ff5252; }
+  </style>
+</head>
+<body>
+  <div style="text-align: center;">
+    <button id="startButton">게임 시작</button>
+    <canvas id="gameCanvas" width="400" height="440"></canvas>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
